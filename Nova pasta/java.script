@@ -1,0 +1,36 @@
+// menu responsivo
+
+const menuHamburguer = document.getElementById('meuToggle');
+const navLista = document.getElementById('navLista');
+
+menuHamburguer.addEventListener('click', () => {
+	const mostraOpcoes = navLista.classList.toggle('show');
+	menuHamburguer.setAttribute('aria-expanded', mostraOpcoes);
+});
+
+// fecha menu ao clicar em um link
+navLista.addEventListener('click', (e) => {
+	if(e.target.tagName === 'A' && navLista.classList.contains('show')){
+		navLista.classList.remove('show');
+		menuHamburguer.setAttribute('aria-expanded', 'false');
+	}
+});
+
+
+const header = document.getElementById('menu');
+const limite = 20;
+
+function onScroll(){
+	if(window.scrollY > limite){
+		header.classList.add('scrolled');
+	}else{
+		header.classList.remove('scrolled');
+	}
+}
+
+window.addEventListener('scroll', onScroll, {passive: true});
+onScroll();
+
+
+
+

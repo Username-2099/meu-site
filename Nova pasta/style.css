@@ -1,0 +1,155 @@
+
+    /**configuração geral**/
+	box-sizing border-box
+    margin
+	padding
+
+
+html{
+	scroll-behavior: smooth;
+}
+
+body{
+	font-family: Arial, helvetica, sans-serif;
+	line-height: 1.5;
+    background-color: #000000;
+	color: #f0f0f0;
+}
+
+section {
+    padding: 20px;
+    margin: 10px auto;
+    max-width: 800px;
+    background-color: #666666;
+    border-radius: 8px;
+}
+
+/* CONFIGURAÇÕES DO BANNER */
+.banner{
+	background: url("https://i.pinimg.com/originals/68/43/cc/6843cc365df18febde115bc70eb15290.gif");
+	background-position: center;
+	background-size: cover;
+	width: auto;
+	color: white;
+	height: 230px;
+	font-display: block;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	text-align: center;
+	padding: 0 1rem;
+}
+
+.banner-content h1{
+	font-size: 2.5rem;
+	margin-bottom: 0.5em;
+}
+
+.banner-content p{
+	font-size: 1.1rem;
+}
+
+/* CONFIGURAÇÕES DO MENU */
+
+#menu{
+	background: linear-gradient(90deg, #0f177a, #111827);
+	color: #fff;
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+}
+
+.container{
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 0 1rem;
+}
+
+.nav-wrapper{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1rem;
+	padding: 0.75rem 0;
+	transition:  all 200ms ease;
+}
+
+.menu-faixa{
+	font-size: 1.125rem;
+	font-weight: 700;
+	letter-spacing: 0.4px;
+}
+
+nav ul{
+	list-style: none;
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+}
+
+nav a{
+	color: rgba(255, 255, 255, 0.95);
+	text-decoration: none;
+	padding: 0.45rem 0.6rem;
+	border-radius: 6px;
+}
+
+nav a:hover{
+	background: rgba(255, 255, 255, 0.5);
+}
+
+.menu-toggle{
+	display: none;
+	background: none;
+	border: 2px solid rgba(255, 255, 255, 0.4);
+	padding: 6px;
+	border-radius: 8px;
+	color: #fff;
+}
+
+
+/* RESPOSIVIDADE */
+
+@media (max-width: 800px){
+
+	nav ul{
+		position: fixed;
+		right: 0;
+		top: 50px;
+		background: #0b1220;
+		width: 220px;
+		height: calc(100vh - 64px);
+		flex-direction: column;
+		padding: 1rem;
+		transform: translateX(100%);
+		transition: transform 250ms ease;
+	}
+
+	nav ul.show{
+		transform: translateX(0);
+	}
+
+	.menu-toggle{
+		display: block;
+	}
+
+
+}/* fim da media */
+
+
+main{
+	padding: 2rem 0;
+}
+
+section{
+	margin-bottom: 2rem;
+}
+
+footer{
+	background-color: #1a1c20;
+	padding: 1rem;
+	text-align: center;
+	color: #aaa;
+	margin-top: 1rem;
+	font-size: 0.9rem;
+}
